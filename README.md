@@ -373,7 +373,7 @@ app.use((req, res, next) => {
 
 ## 👤 Autor
 
-**Yrvin Pachas**  
+**Yrvin Pachas - QA Automation / FullStack Developer**  
 Proyecto de aprendizaje - Curso Express.js
 
 ---
